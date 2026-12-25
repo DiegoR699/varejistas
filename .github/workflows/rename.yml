@@ -1,0 +1,1 @@
+{"name":"R","on":"workflow_dispatch","permissions":{"contents":"write"},"jobs":{"r":{"runs-on":"ubuntu-latest","steps":[{"uses":"actions/checkout@v4"},{"run":"git mv varejistas-2.html index.html;git config user.name bot;git config user.email bot@users.noreply.github.com;git commit -m rename;git push"}]}}}
